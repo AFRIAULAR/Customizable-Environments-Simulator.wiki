@@ -1,4 +1,4 @@
-# Estructura de carpetas utilizada
+# 🗂Estructura de carpetas utilizada
 ```
 Assets/
 ├── Audio/                  # Clips de audio y música
