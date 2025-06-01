@@ -1,4 +1,4 @@
-# Guía de Personalización del Entorno
+# 🎨Guía de Personalización del Entorno
 
 ## Elementos Personalizables
 
